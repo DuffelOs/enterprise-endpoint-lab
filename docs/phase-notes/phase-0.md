@@ -1,0 +1,1 @@
+Set up Hyper-V with windows 11 enteprise and group VMs. The VMs have access to the internet via an internal switch. This allows each VM to to reach the internet while staying off the home network while avoiding the DHCP server giving out ip addresses to devies on the home network. I also created a new default gateway with a range that avoids conflicting with my home network. 
